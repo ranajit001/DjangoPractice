@@ -39,7 +39,9 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     # custom apps
-    'employees'
+    'employees',
+    'todo',
+    "rest_framework",
 ]
 
 MIDDLEWARE = [

@@ -8,3 +8,4 @@ def home(request):
     # return HttpResponse('Hello world')
     # return HttpResponse('<h1> Hellow World </h1>')
     return render (request,'home.html')
+    # return render (request,'taskHome.html')

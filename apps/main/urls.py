@@ -24,5 +24,7 @@ from django.conf.urls.static import static
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',views.home),
-    path("employee/",include("employees.urls"))
+    # path('taskHome/', views.home, name='taskHome'),
+    path("employee/",include("employees.urls")),
+    #  path('todo/', include('todo.urls')),
 ] + static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)
